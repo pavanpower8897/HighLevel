@@ -37,6 +37,19 @@
 
 Ex: Yes, future workflows may require online revision history. But today our confirmed operational requirement is current-state workflow execution, while immutable historical lineage already exists in append-only pipelines. We can evolve the online model toward versioning once real product workflows justify the additional complexity
 
+
+Strategic takeaway:
+
+For every critical dependency, understand:
+1. What can fail?
+2. How does that failure propagate?
+3. Which component detects it?
+4. Which component contains it?
+5. How does the system recover?
+This is the foundation of failure-mode analysis.
+
+
+
 System design good resources:
 
 https://medium.com/coders-mojo/quick-roundup-solved-system-design-case-studies-6ad776d437cf
